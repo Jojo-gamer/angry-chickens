@@ -1,0 +1,16 @@
+{
+  "name": "angry-chickens",
+  "author": "cmgt",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --outDir=docs --base=./"
+  },
+  "devDependencies": {
+    "vite": "^8.0.3"
+  },
+  "dependencies": {
+    "excalibur": "^0.32.0"
+  }
+}
